@@ -1,0 +1,2537 @@
+{
+  "version": "2.11",
+  "children": [
+    {
+      "type": "frame",
+      "id": "W7Lau",
+      "x": 0,
+      "y": 0,
+      "name": "Página Inicial",
+      "width": 1440,
+      "fill": {
+        "type": "gradient",
+        "gradientType": "linear",
+        "enabled": true,
+        "rotation": 180,
+        "size": {
+          "height": 1
+        },
+        "colors": [
+          {
+            "color": "$color-surface",
+            "position": 0
+          },
+          {
+            "color": "#E6F1F7",
+            "position": 1
+          }
+        ]
+      },
+      "layout": "vertical",
+      "gap": 32,
+      "padding": [
+        24,
+        40,
+        48,
+        40
+      ],
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "frame",
+          "id": "zBzeu",
+          "name": "header",
+          "width": "fill_container",
+          "padding": [
+            8,
+            0
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "NhQ5a",
+              "name": "brand",
+              "layout": "vertical",
+              "gap": 4,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "paKGW",
+                  "fill": "$color-secondary",
+                  "content": "ENGENHARIA SANITARIA E AMBIENTAL | UFSC",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 1.2
+                },
+                {
+                  "type": "text",
+                  "id": "TrJq5",
+                  "fill": "$color-ink",
+                  "content": "🎓 Formatura Laura Bin",
+                  "fontFamily": "$font-heading",
+                  "fontSize": 30,
+                  "fontWeight": "700"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "hOVQC",
+              "name": "tabs",
+              "fill": "#FFFFFFAA",
+              "cornerRadius": "$radius-lg",
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "#28618112",
+                "offset": {
+                  "x": 0,
+                  "y": 10
+                },
+                "blur": 24
+              },
+              "gap": 10,
+              "padding": 8,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Vpgxk",
+                  "name": "tab1",
+                  "fill": "$color-primary",
+                  "cornerRadius": "$radius-lg",
+                  "padding": [
+                    12,
+                    18
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "7ul3L",
+                      "fill": "$color-surface",
+                      "content": "Formatura",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "qt729",
+                  "name": "tab2",
+                  "padding": [
+                    12,
+                    18
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "lw3kJ",
+                      "fill": "$color-ink",
+                      "content": "Unidades de conservacao",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "17hc3",
+                  "name": "tab3",
+                  "padding": [
+                    12,
+                    18
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ZD0us",
+                      "fill": "$color-ink",
+                      "content": "Fotos",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "nKXVe",
+                  "name": "tab4",
+                  "padding": [
+                    12,
+                    18
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "2uyAN",
+                      "fill": "$color-ink",
+                      "content": "Recados",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "EkhOp",
+          "name": "carouselHome",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 20,
+          "children": [
+            {
+              "type": "frame",
+              "id": "uXTuQ",
+              "name": "intro",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 10,
+              "padding": [
+                0,
+                4
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "vrb4S",
+                  "fill": "$color-secondary",
+                  "content": "Memorias da graduacao",
+                  "fontFamily": "IBM Plex Mono",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 1.2
+                },
+                {
+                  "type": "text",
+                  "id": "tVoGn",
+                  "fill": "$color-primary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Uma sequencia de fotos para contar, de forma simples, a jornada da Laura.",
+                  "lineHeight": 1,
+                  "fontFamily": "Newsreader",
+                  "fontSize": 56,
+                  "fontWeight": "700"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "R9k7n",
+              "name": "carousel",
+              "width": "fill_container",
+              "fill": "#FFFFFFD9",
+              "cornerRadius": 28,
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "#28618112",
+                "offset": {
+                  "x": 0,
+                  "y": 14
+                },
+                "blur": 34
+              },
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "aIgRl",
+                  "name": "track",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "v9Ek8",
+                      "name": "card1",
+                      "width": 300,
+                      "height": 513,
+                      "fill": "#DCEAF2",
+                      "cornerRadius": 24,
+                      "layout": "vertical",
+                      "padding": 20,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "DMQTJ",
+                          "fill": "$color-ink",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "O comeco de tudo, com curiosidade e coragem para aprender.",
+                          "lineHeight": 1.08,
+                          "fontFamily": "Newsreader",
+                          "fontSize": 28,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "74kb1",
+                      "name": "card2",
+                      "width": "fill_container",
+                      "height": 520,
+                      "fill": {
+                        "type": "gradient",
+                        "gradientType": "linear",
+                        "enabled": true,
+                        "rotation": 145,
+                        "size": {
+                          "height": 1
+                        },
+                        "colors": [
+                          {
+                            "color": "#286181",
+                            "position": 0
+                          },
+                          {
+                            "color": "#8EB8CF",
+                            "position": 1
+                          }
+                        ]
+                      },
+                      "cornerRadius": 28,
+                      "layout": "vertical",
+                      "padding": 24,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "PT0F3",
+                          "fill": "$color-surface",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Entre aulas, projetos e amizades, a graduacao virou memoria viva.",
+                          "lineHeight": 1.06,
+                          "fontFamily": "Newsreader",
+                          "fontSize": 36,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ft6w5",
+                      "name": "card3",
+                      "width": 300,
+                      "height": 420,
+                      "fill": "#EAF4F8",
+                      "cornerRadius": 24,
+                      "layout": "vertical",
+                      "padding": 20,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "3seTV",
+                          "fill": "$color-ink",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Agora a celebracao marca o fim de um ciclo e o inicio de outro.",
+                          "lineHeight": 1.08,
+                          "fontFamily": "Newsreader",
+                          "fontSize": 28,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "o8oMQ",
+                  "width": "fill_container",
+                  "gap": 10,
+                  "justifyContent": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "eAEaG",
+                      "width": 38,
+                      "height": 8,
+                      "fill": "$color-primary",
+                      "cornerRadius": 999
+                    },
+                    {
+                      "type": "frame",
+                      "id": "btZlU",
+                      "width": 8,
+                      "height": 8,
+                      "fill": "#C7DCE8",
+                      "cornerRadius": 999
+                    },
+                    {
+                      "type": "frame",
+                      "id": "l4ANQ",
+                      "width": 8,
+                      "height": 8,
+                      "fill": "#C7DCE8",
+                      "cornerRadius": 999
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "deMTb",
+      "x": 1600,
+      "y": 0,
+      "name": "Página Unidades de Conservação",
+      "width": 1440,
+      "fill": {
+        "type": "gradient",
+        "gradientType": "linear",
+        "enabled": true,
+        "rotation": 180,
+        "size": {
+          "height": 1
+        },
+        "colors": [
+          {
+            "color": "$color-surface",
+            "position": 0
+          },
+          {
+            "color": "#EDF6FB",
+            "position": 1
+          }
+        ]
+      },
+      "layout": "vertical",
+      "gap": 32,
+      "padding": [
+        24,
+        40,
+        48,
+        40
+      ],
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "frame",
+          "id": "6POx6",
+          "name": "header",
+          "width": "fill_container",
+          "padding": [
+            8,
+            0
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "E6jxI",
+              "name": "brand",
+              "layout": "vertical",
+              "gap": 4,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "DiDVv",
+                  "fill": "$color-secondary",
+                  "content": "ENGENHARIA SANITARIA E AMBIENTAL | UFSC",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 1.2
+                },
+                {
+                  "type": "text",
+                  "id": "0DD2Q",
+                  "fill": "$color-ink",
+                  "content": "🎓 Formatura Laura Bin",
+                  "fontFamily": "$font-heading",
+                  "fontSize": 30,
+                  "fontWeight": "700"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Cfz06",
+              "name": "tabs",
+              "fill": "#FFFFFFAA",
+              "cornerRadius": "$radius-lg",
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "#28618112",
+                "offset": {
+                  "x": 0,
+                  "y": 10
+                },
+                "blur": 24
+              },
+              "gap": 10,
+              "padding": 8,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "lttSz",
+                  "name": "tab1",
+                  "padding": [
+                    12,
+                    18
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "WfcaV",
+                      "fill": "$color-ink",
+                      "content": "Formatura",
+                      "fontFamily": "Geist",
+                      "fontSize": 15,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "pvxQX",
+                  "name": "tab2",
+                  "fill": "$color-primary",
+                  "cornerRadius": "$radius-lg",
+                  "padding": [
+                    12,
+                    18
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "SEgfl",
+                      "fill": "$color-surface",
+                      "content": "Unidades de conservacao",
+                      "fontFamily": "Geist",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "A1xgv",
+                  "name": "tab3",
+                  "padding": [
+                    12,
+                    18
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "tSErN",
+                      "fill": "$color-ink",
+                      "content": "Fotos",
+                      "fontFamily": "Geist",
+                      "fontSize": 15,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "lXOuv",
+                  "name": "tab4",
+                  "padding": [
+                    12,
+                    18
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "kvVPb",
+                      "fill": "$color-ink",
+                      "content": "Recados",
+                      "fontFamily": "Geist",
+                      "fontSize": 15,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "6EHWM",
+          "name": "intro",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 10,
+          "padding": [
+            0,
+            4
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "Fm4Ae",
+              "fill": "$color-primary",
+              "content": "Unidades de conservação",
+              "fontFamily": "Newsreader",
+              "fontSize": 54,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "g8D73",
+              "fill": "$color-ink",
+              "textGrowth": "fixed-width",
+              "width": 880,
+              "content": "Mapa interativo com unidades destacadas por shape, cada uma abrindo um dialogo com imagens e contexto do lugar.",
+              "lineHeight": 1.45,
+              "fontFamily": "Geist",
+              "fontSize": 18,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "KTlTh",
+          "name": "content",
+          "width": "fill_container",
+          "gap": 24,
+          "children": [
+            {
+              "type": "frame",
+              "id": "G5kav",
+              "name": "mapWrap",
+              "width": "fill_container",
+              "fill": "#FFFFFFD9",
+              "cornerRadius": "$radius-lg",
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "#28618112",
+                "offset": {
+                  "x": 0,
+                  "y": 12
+                },
+                "blur": 28
+              },
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "gXeGW",
+                  "name": "map",
+                  "width": "fill_container",
+                  "height": 520,
+                  "fill": {
+                    "type": "gradient",
+                    "gradientType": "linear",
+                    "enabled": true,
+                    "rotation": 180,
+                    "size": {
+                      "height": 1
+                    },
+                    "colors": [
+                      {
+                        "color": "#EDF7FB",
+                        "position": 0
+                      },
+                      {
+                        "color": "#D8EAF4",
+                        "position": 1
+                      }
+                    ]
+                  },
+                  "cornerRadius": "$radius-lg",
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "path",
+                      "id": "hWZZD",
+                      "x": 120,
+                      "y": 110,
+                      "geometry": "M25 77c-12-20-5-50 18-59 25-10 49-8 74-14 30-6 67 3 74 34 6 26-15 49-14 73 1 26 17 60-9 77-27 17-59-1-85-6-25-5-55 2-69-19-16-24-9-60 11-86z",
+                      "fill": "#77A6C4",
+                      "width": 210,
+                      "height": 150,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 3,
+                        "fill": "#286181"
+                      }
+                    },
+                    {
+                      "type": "path",
+                      "id": "l5sKK",
+                      "x": 390,
+                      "y": 210,
+                      "geometry": "M31 10c24-16 57-11 85-2 26 9 52 32 50 61-1 31-29 51-57 58-27 7-55-8-78-23-25-17-40-44-24-69 6-10 14-18 24-25z",
+                      "fill": "#286181",
+                      "width": 170,
+                      "height": 118,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 3,
+                        "fill": "#FEFFF8"
+                      }
+                    },
+                    {
+                      "type": "path",
+                      "id": "jcWig",
+                      "x": 260,
+                      "y": 330,
+                      "geometry": "M34 15c20-14 44-9 64 0 19 9 45 17 47 40 3 24-19 40-36 52-17 12-39 17-59 11-22-7-42-24-46-47-3-21 13-44 30-56z",
+                      "fill": "#A7C8DA",
+                      "width": 150,
+                      "height": 108,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 3,
+                        "fill": "#286181"
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "id": "q9JTD",
+                      "x": 108,
+                      "y": 84,
+                      "fill": "$color-primary",
+                      "content": "APA Costa Azul",
+                      "fontFamily": "IBM Plex Mono",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "zWAHJ",
+                      "x": 384,
+                      "y": 186,
+                      "fill": "$color-surface",
+                      "content": "Serra do Mar",
+                      "fontFamily": "IBM Plex Mono",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "G3F1N",
+                      "x": 252,
+                      "y": 304,
+                      "fill": "$color-primary",
+                      "content": "Mata do Rio",
+                      "fontFamily": "IBM Plex Mono",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "wNFYd",
+      "x": 3198,
+      "y": 0,
+      "name": "Página Fotos do Evento",
+      "width": 1440,
+      "fill": {
+        "type": "gradient",
+        "gradientType": "linear",
+        "enabled": true,
+        "rotation": 180,
+        "size": {
+          "height": 1
+        },
+        "colors": [
+          {
+            "color": "$color-surface",
+            "position": 0
+          },
+          {
+            "color": "#F3FAFD",
+            "position": 1
+          }
+        ]
+      },
+      "layout": "vertical",
+      "gap": 32,
+      "padding": [
+        24,
+        40,
+        48,
+        40
+      ],
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "frame",
+          "id": "Irv7v",
+          "name": "header",
+          "width": "fill_container",
+          "padding": [
+            8,
+            0
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "toQEL",
+              "name": "brand",
+              "layout": "vertical",
+              "gap": 4,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "g9Nti",
+                  "fill": "$color-secondary",
+                  "content": "ENGENHARIA SANITARIA E AMBIENTAL | UFSC",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 1.2
+                },
+                {
+                  "type": "text",
+                  "id": "ScvRo",
+                  "fill": "$color-ink",
+                  "content": "🎓 Formatura Laura Bin",
+                  "fontFamily": "$font-heading",
+                  "fontSize": 30,
+                  "fontWeight": "700"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "qIWP3",
+              "name": "tabs",
+              "fill": "#FFFFFFAA",
+              "cornerRadius": "$radius-lg",
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "#28618112",
+                "offset": {
+                  "x": 0,
+                  "y": 10
+                },
+                "blur": 24
+              },
+              "gap": 10,
+              "padding": 8,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Au4XM",
+                  "name": "tab1",
+                  "padding": [
+                    12,
+                    18
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "jKN02",
+                      "fill": "$color-ink",
+                      "content": "Formatura",
+                      "fontFamily": "Geist",
+                      "fontSize": 15,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "7o6vG",
+                  "name": "tab2",
+                  "padding": [
+                    12,
+                    18
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "MriA2",
+                      "fill": "$color-ink",
+                      "content": "Unidades de conservacao",
+                      "fontFamily": "Geist",
+                      "fontSize": 15,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "oIO8S",
+                  "name": "tab3",
+                  "fill": "$color-primary",
+                  "cornerRadius": "$radius-lg",
+                  "padding": [
+                    12,
+                    18
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ZZjhD",
+                      "fill": "$color-surface",
+                      "content": "Fotos",
+                      "fontFamily": "Geist",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ss1uM",
+                  "name": "tab4",
+                  "padding": [
+                    12,
+                    18
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "JBByx",
+                      "fill": "$color-ink",
+                      "content": "Recados",
+                      "fontFamily": "Geist",
+                      "fontSize": 15,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "NkxuH",
+          "name": "intro",
+          "width": "fill_container",
+          "gap": 10,
+          "padding": [
+            0,
+            4
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "dDy5K",
+              "name": "Frame 1",
+              "clip": true,
+              "width": "fill_container",
+              "height": 83,
+              "fill": "#FFFFFF",
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "LIqcG",
+                  "fill": "$color-primary",
+                  "content": "Fotos do Evento",
+                  "fontFamily": "Newsreader",
+                  "fontSize": 54,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "v2T1t",
+                  "fill": "$color-ink",
+                  "textGrowth": "fixed-width",
+                  "width": 900,
+                  "content": "Adicione suas fotos ou baixe as fotos oficiais.",
+                  "lineHeight": 1.45,
+                  "fontFamily": "Geist",
+                  "fontSize": 18,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "06kXg",
+              "name": "minimalUpload",
+              "width": 520,
+              "stroke": {
+                "align": "inside",
+                "thickness": 1
+              },
+              "layout": "vertical",
+              "gap": 10,
+              "justifyContent": "center",
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "V5IRD",
+                  "fill": "$color-primary",
+                  "content": "Envie suas Fotos!",
+                  "fontFamily": "$font-heading",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "letterSpacing": 1.1
+                },
+                {
+                  "type": "text",
+                  "id": "knX4j",
+                  "fill": "$color-ink",
+                  "content": "E as deixe disponível na galeria compartilhada.",
+                  "lineHeight": 1.4,
+                  "fontFamily": "$font-body",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "Wv1h3",
+                  "fill": "$color-primary",
+                  "cornerRadius": 999,
+                  "gap": 8,
+                  "padding": [
+                    10,
+                    14
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "NuJeR",
+                      "fill": "$color-surface",
+                      "content": "Selecionar arquivos",
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "QfxNd",
+          "name": "content",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 20,
+          "children": [
+            {
+              "type": "frame",
+              "id": "X6JcG",
+              "name": "grid",
+              "width": "fill_container",
+              "fill": "#FFFFFFD9",
+              "cornerRadius": "$radius-lg",
+              "layout": "vertical",
+              "gap": 14,
+              "padding": 24,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "H2u6o",
+                  "fill": "$color-primary",
+                  "content": "Fotos oficiais da formanda",
+                  "fontFamily": "IBM Plex Mono",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 1.1
+                },
+                {
+                  "type": "frame",
+                  "id": "UA4eY",
+                  "name": "official",
+                  "width": "fill_container",
+                  "gap": 14,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "aXIvZ",
+                      "name": "officialHero",
+                      "width": "fill_container",
+                      "height": 354,
+                      "fill": {
+                        "type": "gradient",
+                        "gradientType": "linear",
+                        "enabled": true,
+                        "rotation": 140,
+                        "size": {
+                          "height": 1
+                        },
+                        "colors": [
+                          {
+                            "color": "#214F69",
+                            "position": 0
+                          },
+                          {
+                            "color": "#77a6c4",
+                            "position": 1
+                          }
+                        ]
+                      },
+                      "cornerRadius": 20,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 2,
+                        "fill": "$color-primary"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "e6md8",
+                      "width": 320,
+                      "layout": "vertical",
+                      "gap": 14,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "vVyiw",
+                          "name": "officialA",
+                          "width": "fit_content(0)",
+                          "height": 170,
+                          "fill": "#DDECF4",
+                          "cornerRadius": 20
+                        },
+                        {
+                          "type": "frame",
+                          "id": "rHmhg",
+                          "name": "officialB",
+                          "width": "fit_content(0)",
+                          "height": 170,
+                          "fill": "#C6DCE9",
+                          "cornerRadius": 20
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "AcSNA",
+                  "name": "shared",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "1Xaw5",
+                      "fill": "$color-secondary",
+                      "content": "Fotos compartilhadas",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "letterSpacing": 1.1
+                    },
+                    {
+                      "type": "frame",
+                      "id": "jV95Z",
+                      "width": "fill_container",
+                      "gap": 14,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "acHyz",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 14,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "oKy2S",
+                              "width": "fill_container",
+                              "height": 164,
+                              "fill": "#E6F1F7",
+                              "cornerRadius": 18
+                            },
+                            {
+                              "type": "frame",
+                              "id": "PFG9R",
+                              "width": "fill_container",
+                              "height": 232,
+                              "fill": "#C9DFEB",
+                              "cornerRadius": 18
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "u7ZgZ",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 14,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "T8pws",
+                              "width": "fill_container",
+                              "height": 228,
+                              "fill": {
+                                "type": "gradient",
+                                "gradientType": "linear",
+                                "enabled": true,
+                                "rotation": 145,
+                                "size": {
+                                  "height": 1
+                                },
+                                "colors": [
+                                  {
+                                    "color": "#286181",
+                                    "position": 0
+                                  },
+                                  {
+                                    "color": "#9CC2D7",
+                                    "position": 1
+                                  }
+                                ]
+                              },
+                              "cornerRadius": 18
+                            },
+                            {
+                              "type": "frame",
+                              "id": "yMEN8",
+                              "width": "fill_container",
+                              "height": 176,
+                              "fill": "#EAF4F8",
+                              "cornerRadius": 18
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "d5zFH",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 14,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "8pS84",
+                              "width": "fill_container",
+                              "height": 190,
+                              "fill": "#D8E9F2",
+                              "cornerRadius": 18
+                            },
+                            {
+                              "type": "frame",
+                              "id": "MJQvm",
+                              "width": "fill_container",
+                              "height": 250,
+                              "fill": "#F0F7FA",
+                              "cornerRadius": 18
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "w3hQh",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 14,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "RNEFM",
+                              "width": "fill_container",
+                              "height": 246,
+                              "fill": "#D4E6F0",
+                              "cornerRadius": 18
+                            },
+                            {
+                              "type": "frame",
+                              "id": "qrLdE",
+                              "width": "fill_container",
+                              "height": 172,
+                              "fill": "#E7F1F6",
+                              "cornerRadius": 18
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "Yq349",
+      "x": 4799,
+      "y": 0,
+      "name": "Página de Recados",
+      "width": 1440,
+      "fill": {
+        "type": "gradient",
+        "gradientType": "linear",
+        "enabled": true,
+        "rotation": 180,
+        "size": {
+          "height": 1
+        },
+        "colors": [
+          {
+            "color": "$color-surface",
+            "position": 0
+          },
+          {
+            "color": "#F7FBF4",
+            "position": 1
+          }
+        ]
+      },
+      "layout": "vertical",
+      "gap": 32,
+      "padding": [
+        24,
+        40,
+        48,
+        40
+      ],
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "frame",
+          "id": "d5e3P",
+          "name": "header",
+          "width": "fill_container",
+          "padding": [
+            8,
+            0
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "XiFPc",
+              "name": "brand",
+              "layout": "vertical",
+              "gap": 4,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "YWUzP",
+                  "fill": "$color-secondary",
+                  "content": "ENGENHARIA SANITARIA E AMBIENTAL | UFSC",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 1.2
+                },
+                {
+                  "type": "text",
+                  "id": "gnxl3",
+                  "fill": "$color-ink",
+                  "content": "🎓 Formatura Laura Bin",
+                  "fontFamily": "$font-heading",
+                  "fontSize": 30,
+                  "fontWeight": "700"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "PaO89",
+              "name": "tabs",
+              "fill": "#FFFFFFAA",
+              "cornerRadius": "$radius-lg",
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "#28618112",
+                "offset": {
+                  "x": 0,
+                  "y": 10
+                },
+                "blur": 24
+              },
+              "gap": 10,
+              "padding": 8,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "tc27Z",
+                  "name": "tab1",
+                  "padding": [
+                    12,
+                    18
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "rIwxA",
+                      "fill": "$color-ink",
+                      "content": "Formatura",
+                      "fontFamily": "Geist",
+                      "fontSize": 15,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "If0k4",
+                  "name": "tab2",
+                  "padding": [
+                    12,
+                    18
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "DwuZT",
+                      "fill": "$color-ink",
+                      "content": "Unidades de conservacao",
+                      "fontFamily": "Geist",
+                      "fontSize": 15,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "1Qv94",
+                  "name": "tab3",
+                  "padding": [
+                    12,
+                    18
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "C6JhD",
+                      "fill": "$color-ink",
+                      "content": "Fotos",
+                      "fontFamily": "Geist",
+                      "fontSize": 15,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "bSwvF",
+                  "name": "tab4",
+                  "fill": "$color-primary",
+                  "cornerRadius": "$radius-lg",
+                  "padding": [
+                    12,
+                    18
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "sOSVb",
+                      "fill": "$color-surface",
+                      "content": "Recados",
+                      "fontFamily": "Geist",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "tqmFJ",
+          "name": "intro",
+          "width": "fill_container",
+          "gap": 10,
+          "padding": [
+            0,
+            4
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "CS9eq",
+              "name": "Frame 2",
+              "clip": true,
+              "width": "fill_container",
+              "height": 83,
+              "fill": "#FFFFFF",
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "w38B7",
+                  "fill": "$color-primary",
+                  "content": "Mural de recados",
+                  "fontFamily": "Newsreader",
+                  "fontSize": 54,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "31bG5",
+                  "fill": "$color-ink",
+                  "textGrowth": "fixed-width",
+                  "width": 860,
+                  "content": "Deixe uma mensagem no mural. ",
+                  "lineHeight": 1.45,
+                  "fontFamily": "Geist",
+                  "fontSize": 18,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "4O5NI",
+              "name": "plusBtn",
+              "width": 206,
+              "height": 44,
+              "fill": "$color-primary",
+              "cornerRadius": 999,
+              "gap": 8,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Mldu4",
+                  "fill": "$color-surface",
+                  "content": "+",
+                  "fontFamily": "$font-body",
+                  "fontSize": 26,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "tkM9v",
+                  "name": "plusHint",
+                  "rotation": -359.88792812312533,
+                  "fill": "$color-surface",
+                  "content": "Adicionar post-it",
+                  "fontFamily": "$font-body",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "FHXro",
+          "name": "content",
+          "width": 1360,
+          "height": 640,
+          "layout": "none",
+          "children": [
+            {
+              "type": "frame",
+              "id": "zmeM7",
+              "x": 0,
+              "y": 0,
+              "name": "board",
+              "width": 1360,
+              "fill": "#FFFFFFD9",
+              "cornerRadius": "$radius-lg",
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "#28618112",
+                "offset": {
+                  "x": 0,
+                  "y": 12
+                },
+                "blur": 28
+              },
+              "layout": "vertical",
+              "gap": 18,
+              "padding": 24,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "9PbIS",
+                  "fill": "$color-primary",
+                  "content": "Recados publicados",
+                  "fontFamily": "IBM Plex Mono",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 1.1
+                },
+                {
+                  "type": "frame",
+                  "id": "YinIx",
+                  "name": "row1",
+                  "width": "fill_container",
+                  "gap": 18,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "rbXiz",
+                      "name": "n1",
+                      "rotation": -3.0000000000000004,
+                      "width": "fill_container",
+                      "fill": "#F8F1A8",
+                      "cornerRadius": "$radius-md",
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": 18,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "tPj7a",
+                          "fill": "$color-ink",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Que alegria dividir esse dia com voce.",
+                          "lineHeight": 1.08,
+                          "fontFamily": "Newsreader",
+                          "fontSize": 24,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "rmOUy",
+                      "name": "n2",
+                      "rotation": 2,
+                      "width": "fill_container",
+                      "fill": "#CBE5F3",
+                      "cornerRadius": "$radius-md",
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": 18,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "0Mv2t",
+                          "fill": "$color-ink",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Orgulho de acompanhar sua jornada.",
+                          "lineHeight": 1.08,
+                          "fontFamily": "Newsreader",
+                          "fontSize": 24,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Wqtow",
+                  "name": "row2",
+                  "width": "fill_container",
+                  "gap": 18,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "p3Ba5",
+                      "name": "n3",
+                      "rotation": -2,
+                      "width": "fill_container",
+                      "fill": "#D9F0D2",
+                      "cornerRadius": "$radius-md",
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": 18,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Zbu8e",
+                          "fill": "$color-ink",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Seu cuidado com o mundo sempre inspirou todo mundo aqui.",
+                          "lineHeight": 1.08,
+                          "fontFamily": "Newsreader",
+                          "fontSize": 24,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "0S4b7",
+                      "name": "n4",
+                      "rotation": 3.0000000000000004,
+                      "width": "fill_container",
+                      "fill": "#F4DCC6",
+                      "cornerRadius": "$radius-md",
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": 18,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "KXrV4",
+                          "fill": "$color-ink",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Post-its draggables, mas alinhados em uma grade viva e organizada.",
+                          "lineHeight": 1.08,
+                          "fontFamily": "Newsreader",
+                          "fontSize": 24,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ApRF7",
+              "x": 430,
+              "y": 118,
+              "name": "form",
+              "width": 500,
+              "fill": "#FFFFFFF2",
+              "cornerRadius": 24,
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "#28618118",
+                "offset": {
+                  "x": 0,
+                  "y": 18
+                },
+                "blur": 40
+              },
+              "layout": "vertical",
+              "gap": 12,
+              "padding": 20,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "gu6cC",
+                  "fill": "$color-primary",
+                  "content": "Novo recado",
+                  "fontFamily": "IBM Plex Mono",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 1.1
+                },
+                {
+                  "type": "text",
+                  "id": "hAVHj",
+                  "fill": "$color-ink",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Escreva uma mensagem para a Laura",
+                  "lineHeight": 1.05,
+                  "fontFamily": "Newsreader",
+                  "fontSize": 28,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "wPXH4",
+                  "width": "fill_container",
+                  "fill": "#F6FBFD",
+                  "cornerRadius": 16,
+                  "layout": "vertical",
+                  "padding": [
+                    14,
+                    16
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "YZQmH",
+                      "fill": "#7A8A92",
+                      "content": "Seu nome",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "4EzOt",
+                  "width": "fill_container",
+                  "height": 132,
+                  "fill": "#F6FBFD",
+                  "cornerRadius": 16,
+                  "layout": "vertical",
+                  "padding": [
+                    14,
+                    16
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "m3uHf",
+                      "fill": "#7A8A92",
+                      "content": "Escreva seu recado aqui...",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "je394",
+                  "name": "uploadArea",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "WhcNS",
+                      "width": "fill_container",
+                      "height": 112,
+                      "fill": "#F6FBFD",
+                      "cornerRadius": 18,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 2,
+                        "fill": "#B7D2E2"
+                      },
+                      "layout": "vertical",
+                      "gap": 6,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "atDT6",
+                          "fill": "$color-primary",
+                          "content": "Adicionar foto",
+                          "fontFamily": "Geist",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "dYKxa",
+                          "fill": "#6F8794",
+                          "content": "Arraste uma imagem aqui ou clique para selecionar",
+                          "fontFamily": "Geist",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "twpaP",
+                      "width": "fill_container",
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Np8VK",
+                          "fill": "$color-primary",
+                          "cornerRadius": 999,
+                          "padding": [
+                            10,
+                            16
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "rNFCI",
+                              "fill": "$color-surface",
+                              "content": "Publicar",
+                              "fontFamily": "Geist",
+                              "fontSize": 14,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "context",
+      "id": "vcvmh",
+      "x": 1600,
+      "y": -316,
+      "name": "Contexto Unidades de Conservação",
+      "width": 419,
+      "height": 321,
+      "content": "A  página de unidades de conservação terá apenas um mapa interativo com os shapes das unidades de conervação selecionadas pela formanda. \n\nAo clicar em uma das áreas de conservação, o usuário irá para a página daquela unidade de conservação, onde poderá ter acesso a uma texto contando sobre e imagens da unidade de conservação."
+    },
+    {
+      "type": "frame",
+      "id": "OI11o",
+      "x": 1600,
+      "y": 1081,
+      "name": "Página Unidade de Conservação - Serra do Mar",
+      "width": 1440,
+      "fill": {
+        "type": "gradient",
+        "gradientType": "linear",
+        "enabled": true,
+        "rotation": 180,
+        "size": {
+          "height": 1
+        },
+        "colors": [
+          {
+            "color": "$color-surface",
+            "position": 0
+          },
+          {
+            "color": "#EDF6FB",
+            "position": 1
+          }
+        ]
+      },
+      "layout": "vertical",
+      "gap": 32,
+      "padding": [
+        24,
+        40,
+        48,
+        40
+      ],
+      "children": [
+        {
+          "type": "frame",
+          "id": "8bGbm",
+          "name": "header",
+          "width": "fill_container",
+          "padding": [
+            8,
+            0
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "GsqBn",
+              "name": "brand",
+              "layout": "vertical",
+              "gap": 4,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "JRLJw",
+                  "fill": "$color-secondary",
+                  "content": "ENGENHARIA SANITARIA E AMBIENTAL | UFSC",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 1.2
+                },
+                {
+                  "type": "text",
+                  "id": "zwujl",
+                  "fill": "$color-ink",
+                  "content": "🎓 Formatura Laura Bin",
+                  "fontFamily": "$font-heading",
+                  "fontSize": 30,
+                  "fontWeight": "700"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "lPSl5",
+              "name": "tabs",
+              "fill": "#FFFFFFAA",
+              "cornerRadius": "$radius-lg",
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "#28618112",
+                "offset": {
+                  "x": 0,
+                  "y": 10
+                },
+                "blur": 24
+              },
+              "gap": 10,
+              "padding": 8,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "13wnq",
+                  "name": "tab1",
+                  "padding": [
+                    12,
+                    18
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "PAhFr",
+                      "fill": "$color-ink",
+                      "content": "Formatura",
+                      "fontFamily": "Geist",
+                      "fontSize": 15,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "AmdWn",
+                  "name": "tab2",
+                  "fill": "$color-primary",
+                  "cornerRadius": "$radius-lg",
+                  "padding": [
+                    12,
+                    18
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "5FLJi",
+                      "fill": "$color-surface",
+                      "content": "Unidades de conservacao",
+                      "fontFamily": "Geist",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "7QJuu",
+                  "name": "tab3",
+                  "padding": [
+                    12,
+                    18
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ht7fW",
+                      "fill": "$color-ink",
+                      "content": "Fotos",
+                      "fontFamily": "Geist",
+                      "fontSize": 15,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "PTDTr",
+                  "name": "tab4",
+                  "padding": [
+                    12,
+                    18
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "lRraz",
+                      "fill": "$color-ink",
+                      "content": "Recados",
+                      "fontFamily": "Geist",
+                      "fontSize": 15,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Nr21I",
+          "name": "intro",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 10,
+          "padding": [
+            0,
+            4
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "66Xg5",
+              "fill": "$color-primary",
+              "content": "Serra do Mar",
+              "fontFamily": "Newsreader",
+              "fontSize": 54,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "9tYgX",
+              "fill": "$color-ink",
+              "textGrowth": "fixed-width",
+              "width": 920,
+              "content": "Pagina de detalhe com texto e imagens da unidade selecionada no mapa, aprofundando o contexto ambiental e afetivo do lugar.",
+              "lineHeight": 1.45,
+              "fontFamily": "Geist",
+              "fontSize": 18,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "cyJ4L",
+              "name": "backBtn",
+              "fill": "#FFFFFFD9",
+              "cornerRadius": 999,
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#D7E7F0"
+              },
+              "gap": 8,
+              "padding": [
+                10,
+                14
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "xg0MA",
+                  "fill": "$color-primary",
+                  "content": "←",
+                  "fontFamily": "Geist",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "KkIAJ",
+                  "fill": "$color-primary",
+                  "content": "Voltar ao mapa",
+                  "fontFamily": "Geist",
+                  "fontSize": 15,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "x3ToE",
+          "name": "content",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 24,
+          "children": [
+            {
+              "type": "frame",
+              "id": "2lLdJ",
+              "name": "hero",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Myuas",
+                  "name": "story",
+                  "width": "fill_container",
+                  "fill": "#FFFFFFD9",
+                  "cornerRadius": 24,
+                  "layout": "vertical",
+                  "gap": 18,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "En7Op",
+                      "gap": 10,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "O6ocf",
+                          "fill": "#E8F3F8",
+                          "cornerRadius": 999,
+                          "padding": [
+                            10,
+                            14
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "4q0Cj",
+                              "fill": "$color-primary",
+                              "content": "Mata Atlantica",
+                              "fontFamily": "IBM Plex Mono",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "zcx5H",
+                          "fill": "#F4F8EC",
+                          "cornerRadius": 999,
+                          "padding": [
+                            10,
+                            14
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "dbSSi",
+                              "fill": "$color-ink",
+                              "content": "Litoral catarinense",
+                              "fontFamily": "IBM Plex Mono",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "8rPv7",
+                      "fill": "$color-ink",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Entre montanhas cobertas de verde e neblina baixa, a Serra do Mar concentra trilhas, nascentes e uma paisagem que traduz permanencia, agua e biodiversidade.",
+                      "lineHeight": 1.08,
+                      "fontFamily": "Newsreader",
+                      "fontSize": 34,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "tSE7u",
+                      "fill": "$color-ink",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Aqui entram o texto principal da unidade e uma narrativa mais sensivel sobre o lugar escolhido pela formanda. A tela funciona como desdobramento do mapa: um espaco para explicar por que essa area importa, o que ela protege e quais memorias ou imagens merecem destaque.",
+                      "lineHeight": 1.55,
+                      "fontFamily": "Geist",
+                      "fontSize": 17,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "brgjC",
+                      "width": "fill_container",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "NvgIe",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "4LjhG",
+                              "fill": "$color-secondary",
+                              "content": "Bioma",
+                              "fontFamily": "IBM Plex Mono",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "ab4NS",
+                              "fill": "$color-ink",
+                              "content": "Mata Atlantica",
+                              "fontFamily": "Geist",
+                              "fontSize": 18,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "VS9VJ",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "lFADj",
+                              "fill": "$color-secondary",
+                              "content": "Clima",
+                              "fontFamily": "IBM Plex Mono",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "eQSg9",
+                              "fill": "$color-ink",
+                              "content": "Umido e serrano",
+                              "fontFamily": "Geist",
+                              "fontSize": 18,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "xZ05r",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "48YSV",
+                              "fill": "$color-secondary",
+                              "content": "Destaque",
+                              "fontFamily": "IBM Plex Mono",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "BxVNs",
+                              "fill": "$color-ink",
+                              "content": "Trilhas e mirantes",
+                              "fontFamily": "Geist",
+                              "fontSize": 18,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "moaIf",
+                  "width": 420,
+                  "height": 371,
+                  "fill": {
+                    "type": "gradient",
+                    "gradientType": "linear",
+                    "enabled": true,
+                    "rotation": 145,
+                    "size": {
+                      "height": 1
+                    },
+                    "colors": [
+                      {
+                        "color": "#2E617F",
+                        "position": 0
+                      },
+                      {
+                        "color": "#8EB8CF",
+                        "position": 1
+                      }
+                    ]
+                  },
+                  "cornerRadius": 24
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "zX2RC",
+              "name": "lower",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "UUFVj",
+                  "width": "fill_container",
+                  "fill": "#FFFFFFD9",
+                  "cornerRadius": 24,
+                  "layout": "vertical",
+                  "gap": 18,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "j49a3",
+                      "fill": "$color-primary",
+                      "content": "Sobre a unidade",
+                      "fontFamily": "IBM Plex Mono",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "o8KDB",
+                      "fill": "$color-ink",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "A unidade protege fragmentos relevantes de floresta, cursos d'agua e corredores ecologicos que conectam diferentes especies. Em uma versao final, esse texto pode ser substituido por um relato autoral da Laura sobre a relacao dela com a Serra do Mar.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Geist",
+                      "fontSize": 17,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "AHIyq",
+                      "fill": "$color-ink",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Tambem e um bom lugar para inserir curiosidades, impactos ambientais positivos, registros de visita e pequenas notas sobre a importancia da conservacao na regiao.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Geist",
+                      "fontSize": 17,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "FRriZ",
+                  "width": 380,
+                  "layout": "vertical",
+                  "gap": 14,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "pn1Ad",
+                      "fill": "$color-primary",
+                      "content": "Galeria da unidade",
+                      "fontFamily": "IBM Plex Mono",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "FtMAJ",
+                      "width": "fill_container",
+                      "height": 180,
+                      "fill": "#DDECF4",
+                      "cornerRadius": 20
+                    },
+                    {
+                      "type": "frame",
+                      "id": "YuriF",
+                      "width": "fill_container",
+                      "height": 220,
+                      "fill": "#C6DCE9",
+                      "cornerRadius": 20
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Ue0UQ",
+                      "width": "fill_container",
+                      "height": 140,
+                      "fill": "#E8F3F8",
+                      "cornerRadius": 20
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "color-ink": {
+      "type": "color",
+      "value": "#434634"
+    },
+    "color-primary": {
+      "type": "color",
+      "value": "#286181"
+    },
+    "color-secondary": {
+      "type": "color",
+      "value": "#77a6c4"
+    },
+    "color-surface": {
+      "type": "color",
+      "value": "#fefff8"
+    },
+    "font-body": {
+      "type": "string",
+      "value": "Geist"
+    },
+    "font-heading": {
+      "type": "string",
+      "value": "Newsreader"
+    },
+    "font-mono": {
+      "type": "string",
+      "value": "IBM Plex Mono"
+    },
+    "radius-lg": {
+      "type": "number",
+      "value": 24
+    },
+    "radius-md": {
+      "type": "number",
+      "value": 16
+    },
+    "radius-sm": {
+      "type": "number",
+      "value": 8
+    },
+    "space-lg": {
+      "type": "number",
+      "value": 32
+    },
+    "space-md": {
+      "type": "number",
+      "value": 20
+    },
+    "space-sm": {
+      "type": "number",
+      "value": 12
+    },
+    "space-xl": {
+      "type": "number",
+      "value": 48
+    },
+    "space-xs": {
+      "type": "number",
+      "value": 8
+    }
+  },
+  "imports": {
+    "P": "pencil:shadcn.lib.pen"
+  }
+}
