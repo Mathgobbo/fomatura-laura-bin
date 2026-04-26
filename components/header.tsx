@@ -1,6 +1,10 @@
+"use client";
+
+import { usePathname } from "next/navigation";
+
 const navigationItems = [
-  { label: "Início", href: "#", active: true },
-  { label: "Conservação", href: "#" },
+  { label: "Início", href: "/" },
+  { label: "Conservação", href: "/unidades-de-conservacao" },
   { label: "Fotos", href: "#" },
   { label: "Recados", href: "#" },
 ];
@@ -10,6 +14,8 @@ type HeaderProps = {
 };
 
 export function Header({ className }: HeaderProps) {
+  const pathname = usePathname();
+
   return (
     <header
       className={[
@@ -33,22 +39,29 @@ export function Header({ className }: HeaderProps) {
         className="w-fit rounded-full border border-primary/8 bg-white/80 p-2 shadow-md backdrop-blur sm:w-auto"
       >
         <ul className="flex flex-wrap items-center gap-2">
-          {navigationItems.map((item) => (
-            <li key={item.label}>
-              <a
-                href={item.href}
-                aria-current={item.active ? "page" : undefined}
-                className={[
-                  "inline-flex rounded-full px-4 py-2 text-xs sm:text-sm font-medium transition-colors sm:px-5",
-                  item.active
-                    ? "bg-primary shadow-lg text-white"
-                    : "hover:bg-primary/6 text-ink",
-                ].join(" ")}
-              >
-                {item.label}
-              </a>
-            </li>
-          ))}
+          {navigationItems.map((item) => {
+            const isActive =
+              item.href === "/"
+                ? pathname === item.href
+                : item.href !== "#" && pathname.startsWith(item.href);
+
+            return (
+              <li key={item.label}>
+                <a
+                  href={item.href}
+                  aria-current={isActive ? "page" : undefined}
+                  className={[
+                    "inline-flex rounded-full px-4 py-2 text-xs font-medium transition-colors sm:px-5 sm:text-sm",
+                    isActive
+                      ? "bg-primary text-white shadow-lg"
+                      : "text-ink hover:bg-primary/6",
+                  ].join(" ")}
+                >
+                  {item.label}
+                </a>
+              </li>
+            );
+          })}
         </ul>
       </nav>
     </header>
