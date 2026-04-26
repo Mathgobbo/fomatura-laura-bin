@@ -5,8 +5,8 @@ import { usePathname } from "next/navigation";
 const navigationItems = [
   { label: "Início", href: "/" },
   { label: "Conservação", href: "/unidades-de-conservacao" },
-  { label: "Fotos", href: "#" },
-  { label: "Recados", href: "#" },
+  // { label: "Fotos", href: "#" },
+  // { label: "Recados", href: "#" },
 ];
 
 type HeaderProps = {

@@ -159,6 +159,10 @@ const memorySlides = [
   {
     image: "/timeline/42.jpeg",
   },
+  {
+    image: "/timeline/43.jpeg",
+    message: "Eu e o mais lindo e fofinho de todos.",
+  },
 ];
 
 const carouselSlides = Array.from(
@@ -172,13 +176,12 @@ const carouselSlides = Array.from(
 export default function Home() {
   return (
     <main className="min-h-screen bg-background text-foreground">
-      <div className="mx-auto flex w-full max-w-7xl flex-col gap-8 px-4 pb-6 pt-6 sm:px-6 lg:px-10 lg:pb-16 lg:pt-8">
+      <div className="mx-auto flex w-full max-w-7xl flex-col gap-8 px-4 pb-6 pt-6 sm:px-6 lg:px-10 lg:py-8">
         <Header />
 
         <section className="flex flex-col gap-3 px-1 pt-2">
           <h1 className="max-w-5xl font-heading text-3xl leading-[0.95] font-bold text-primary sm:text-5xl lg:text-5xl">
-            Uma sequencia de fotos para contar, de forma simples, a jornada da
-            Laura.
+            Um pouco da minha jornada nesses anos na Graduação
           </h1>
         </section>
       </div>

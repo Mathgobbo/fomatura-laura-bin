@@ -37,27 +37,27 @@ const unitContentById: Record<string, UnitContent> = {
   "100": {
     paragraphs: [
       "O Parque Natural Municipal do Manguezal do Itacorubi - Fritz Muller foi criado em 2002 e readequado pelo Decreto n° 24.171/2022.",
-      "Tem como objetivo proteger as areas de manguezal, restinga e vegetacao em regeneracao, essenciais para a biodiversidade costeira.",
-      "Tambem funciona como um bercario da vida marinha, abrigando diversas especies de peixes, crustaceos, aves e outros animais.",
-      "Alem disso, tem papel fundamental na protecao contra enchentes, filtragem da agua e equilibrio ambiental urbano.",
+      "Tem como objetivo proteger as areas de manguezal, restinga e vegetação em regeneração, essenciais para a biodiversidade costeira.",
+      "Também funciona como um berçario da vida marinha, abrigando diversas espécies de peixes, crustáceos, aves e outros animais.",
+      "Além disso, tem papel fundamental na proteção contra enchentes, filtragem da água e equilíbrio ambiental urbano.",
     ],
   },
   "112": {
     paragraphs: [
-      "A Area de Preservacao Ambiental da Baleia Franca e a unica Unidade de Conservacao das selecionadas que nao pertence exclusivamente a Florianopolis, se estendendo a todo o litoral sul catarinense.",
-      "Foi criada em 2000 e tem como principal objetivo proteger a baleia-franca-austral, que utiliza a regiao para reproducao, parto e amamentacao entre os meses de inverno.",
+      "A Área de Preservação Ambiental da Baleia Franca é a única Unidade de Conservação das selecionadas que não pertence exclusivamente a Florianópolis, se estendendo a todo o litoral sul catarinense.",
+      "Foi criada em 2000 e tem como principal objetivo proteger a baleia-franca-austral, que utiliza a região para reprodução, parto e amamentação entre os meses de inverno.",
     ],
     reference: {
       label:
-        "Area de Protecao Ambiental da Baleia Franca - Instituto Chico Mendes de Conservacao da Biodiversidade",
+        "Área de Proteção Ambiental da Baleia Franca - Instituto Chico Mendes de Conservação da Biodiversidade",
       href: "https://share.google/UUnxA7GJ39aw2LxB3",
     },
   },
   "114": {
     paragraphs: [
-      "O Monumento Natural Municipal da Ilha do Campeche e uma Unidade de Conservacao criada pelo Decreto Municipal n° 28.488/2025.",
-      "Tem como objetivo preservar a biodiversidade, o patrimonio arqueologico e a paisagem natural da ilha.",
-      "A ilha protege um dos locais mais importantes do Brasil em termos historicos, com grande concentracao de gravuras rupestres e oficinas liticas.",
+      "O Monumento Natural Municipal da Ilha do Campeche é uma Unidade de Conservação criada pelo Decreto Municipal n° 28.488/2025.",
+      "Tem como objetivo preservar a biodiversidade, o patrimônio arqueológico e a paisagem natural da ilha.",
+      "A ilha protege um dos locais mais importantes do Brasil em termos históricos, com grande concentração de gravuras rupestres e oficinas liticas.",
     ],
   },
 };
@@ -131,10 +131,10 @@ export default async function UnidadeDeConservacao({
 
           <div className="flex flex-col gap-3">
             <span className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-secondary">
-              Unidade de conservacao
+              Unidade de conservação
             </span>
             <h1 className="max-w-5xl font-heading text-3xl leading-[0.95] font-bold text-primary sm:text-5xl lg:text-5xl">
-              {properties?.nome ?? "Unidade de conservacao"}
+              {properties?.nome ?? "Unidade de conservação"}
             </h1>
           </div>
 
@@ -165,7 +165,7 @@ export default async function UnidadeDeConservacao({
           )}
 
           {unitImage && (
-            <div className="relative aspect-[16/9] w-full overflow-hidden rounded-lg border border-primary/10 bg-surface shadow-sm">
+            <div className="relative aspect-video w-full overflow-hidden rounded-lg border border-primary/10 bg-surface shadow-sm">
               <Image
                 src={unitImage.src}
                 alt={unitImage.alt}
@@ -195,7 +195,7 @@ const UCProperties = ({
         <dt className="font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-secondary">
           Tipo
         </dt>
-        <dd className="mt-2 font-serif text-lg text-foreground">
+        <dd className="mt-2 font-serif text-lg text-foreground uppercase">
           {properties?.tipo_unida ?? "Nao informado"}
         </dd>
       </div>
@@ -204,7 +204,7 @@ const UCProperties = ({
         <dt className="font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-secondary">
           Administracao
         </dt>
-        <dd className="mt-2 font-serif text-lg text-foreground">
+        <dd className="mt-2 font-serif text-lg text-foreground uppercase">
           {properties?.administra ?? "Nao informado"}
         </dd>
       </div>
@@ -213,7 +213,7 @@ const UCProperties = ({
         <dt className="font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-secondary">
           Superficie
         </dt>
-        <dd className="mt-2 font-serif text-lg text-foreground">
+        <dd className="mt-2 font-serif text-lg text-foreground uppercase">
           {properties?.superficie ?? "Nao informado"}
         </dd>
       </div>
@@ -222,7 +222,7 @@ const UCProperties = ({
         <dt className="font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-secondary">
           Grupo
         </dt>
-        <dd className="mt-2 font-serif text-lg text-foreground">
+        <dd className="mt-2 font-serif text-lg text-foreground uppercase">
           {properties?.grupo_prot ?? "Nao informado"}
         </dd>
       </div>
