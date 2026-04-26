@@ -17,6 +17,7 @@
   --color-surface: var(--brand-surface);
   --color-ink: var(--brand-ink);
   --font-sans: var(--font-geist-sans);
+  --font-serif: var(--font-newsreader);
   --font-mono: var(--font-ibm-plex-mono);
   --font-heading: var(--font-newsreader);
 }
@@ -40,6 +41,10 @@ body {
 @layer utilities {
   .font-sans {
     font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  }
+
+  .font-serif {
+    font-family: var(--font-newsreader), Georgia, serif;
   }
 
   .font-mono {

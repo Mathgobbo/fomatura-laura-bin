@@ -10,5 +10,5 @@ Nextjs 16 project, with Tailwind and ShadCN. Using Typescript.
 ## Guidelines
 
 - Use Shadcn components whenever possible to reuse the logic.
-- Create components to minimize files number of lines.
+- Create components to minimize files number of lines. And folder os components for each page.
 

@@ -228,163 +228,140 @@
             },
             {
               "type": "frame",
-              "id": "R9k7n",
-              "name": "carousel",
+              "id": "aIgRl",
+              "name": "track",
               "width": "fill_container",
-              "fill": "#FFFFFFD9",
-              "cornerRadius": 28,
-              "effect": {
-                "type": "shadow",
-                "shadowType": "outer",
-                "color": "#28618112",
-                "offset": {
-                  "x": 0,
-                  "y": 14
-                },
-                "blur": 34
-              },
-              "layout": "vertical",
               "gap": 16,
-              "padding": 24,
+              "alignItems": "end",
               "children": [
                 {
                   "type": "frame",
-                  "id": "aIgRl",
-                  "name": "track",
-                  "width": "fill_container",
-                  "gap": 16,
-                  "alignItems": "end",
+                  "id": "v9Ek8",
+                  "name": "card1",
+                  "width": 300,
+                  "height": 513,
+                  "fill": "#DCEAF2",
+                  "cornerRadius": 24,
+                  "layout": "vertical",
+                  "padding": 20,
+                  "justifyContent": "end",
                   "children": [
                     {
-                      "type": "frame",
-                      "id": "v9Ek8",
-                      "name": "card1",
-                      "width": 300,
-                      "height": 513,
-                      "fill": "#DCEAF2",
-                      "cornerRadius": 24,
-                      "layout": "vertical",
-                      "padding": 20,
-                      "justifyContent": "end",
-                      "children": [
-                        {
-                          "type": "text",
-                          "id": "DMQTJ",
-                          "fill": "$color-ink",
-                          "textGrowth": "fixed-width",
-                          "width": "fill_container",
-                          "content": "O comeco de tudo, com curiosidade e coragem para aprender.",
-                          "lineHeight": 1.08,
-                          "fontFamily": "Newsreader",
-                          "fontSize": 28,
-                          "fontWeight": "normal"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "74kb1",
-                      "name": "card2",
+                      "type": "text",
+                      "id": "DMQTJ",
+                      "fill": "$color-ink",
+                      "textGrowth": "fixed-width",
                       "width": "fill_container",
-                      "height": 520,
-                      "fill": {
-                        "type": "gradient",
-                        "gradientType": "linear",
-                        "enabled": true,
-                        "rotation": 145,
-                        "size": {
-                          "height": 1
-                        },
-                        "colors": [
-                          {
-                            "color": "#286181",
-                            "position": 0
-                          },
-                          {
-                            "color": "#8EB8CF",
-                            "position": 1
-                          }
-                        ]
-                      },
-                      "cornerRadius": 28,
-                      "layout": "vertical",
-                      "padding": 24,
-                      "justifyContent": "end",
-                      "children": [
-                        {
-                          "type": "text",
-                          "id": "PT0F3",
-                          "fill": "$color-surface",
-                          "textGrowth": "fixed-width",
-                          "width": "fill_container",
-                          "content": "Entre aulas, projetos e amizades, a graduacao virou memoria viva.",
-                          "lineHeight": 1.06,
-                          "fontFamily": "Newsreader",
-                          "fontSize": 36,
-                          "fontWeight": "normal"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "ft6w5",
-                      "name": "card3",
-                      "width": 300,
-                      "height": 420,
-                      "fill": "#EAF4F8",
-                      "cornerRadius": 24,
-                      "layout": "vertical",
-                      "padding": 20,
-                      "justifyContent": "end",
-                      "children": [
-                        {
-                          "type": "text",
-                          "id": "3seTV",
-                          "fill": "$color-ink",
-                          "textGrowth": "fixed-width",
-                          "width": "fill_container",
-                          "content": "Agora a celebracao marca o fim de um ciclo e o inicio de outro.",
-                          "lineHeight": 1.08,
-                          "fontFamily": "Newsreader",
-                          "fontSize": 28,
-                          "fontWeight": "normal"
-                        }
-                      ]
+                      "content": "O comeco de tudo, com curiosidade e coragem para aprender.",
+                      "lineHeight": 1.08,
+                      "fontFamily": "Newsreader",
+                      "fontSize": 28,
+                      "fontWeight": "normal"
                     }
                   ]
                 },
                 {
                   "type": "frame",
-                  "id": "o8oMQ",
+                  "id": "74kb1",
+                  "name": "card2",
                   "width": "fill_container",
-                  "gap": 10,
-                  "justifyContent": "center",
+                  "height": 520,
+                  "fill": {
+                    "type": "gradient",
+                    "gradientType": "linear",
+                    "enabled": true,
+                    "rotation": 145,
+                    "size": {
+                      "height": 1
+                    },
+                    "colors": [
+                      {
+                        "color": "#286181",
+                        "position": 0
+                      },
+                      {
+                        "color": "#8EB8CF",
+                        "position": 1
+                      }
+                    ]
+                  },
+                  "cornerRadius": 28,
+                  "layout": "vertical",
+                  "padding": 24,
+                  "justifyContent": "end",
                   "children": [
                     {
-                      "type": "frame",
-                      "id": "eAEaG",
-                      "width": 38,
-                      "height": 8,
-                      "fill": "$color-primary",
-                      "cornerRadius": 999
-                    },
-                    {
-                      "type": "frame",
-                      "id": "btZlU",
-                      "width": 8,
-                      "height": 8,
-                      "fill": "#C7DCE8",
-                      "cornerRadius": 999
-                    },
-                    {
-                      "type": "frame",
-                      "id": "l4ANQ",
-                      "width": 8,
-                      "height": 8,
-                      "fill": "#C7DCE8",
-                      "cornerRadius": 999
+                      "type": "text",
+                      "id": "PT0F3",
+                      "fill": "$color-surface",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Entre aulas, projetos e amizades, a graduacao virou memoria viva.",
+                      "lineHeight": 1.06,
+                      "fontFamily": "Newsreader",
+                      "fontSize": 36,
+                      "fontWeight": "normal"
                     }
                   ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ft6w5",
+                  "name": "card3",
+                  "width": 300,
+                  "height": 512,
+                  "fill": "#EAF4F8",
+                  "cornerRadius": 24,
+                  "layout": "vertical",
+                  "padding": 20,
+                  "justifyContent": "end",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "3seTV",
+                      "fill": "$color-ink",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Agora a celebracao marca o fim de um ciclo e o inicio de outro.",
+                      "lineHeight": 1.08,
+                      "fontFamily": "Newsreader",
+                      "fontSize": 28,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "o8oMQ",
+              "width": "fill_container",
+              "gap": 10,
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "eAEaG",
+                  "width": 38,
+                  "height": 8,
+                  "fill": "$color-primary",
+                  "cornerRadius": 999
+                },
+                {
+                  "type": "frame",
+                  "id": "btZlU",
+                  "width": 8,
+                  "height": 8,
+                  "fill": "#C7DCE8",
+                  "cornerRadius": 999
+                },
+                {
+                  "type": "frame",
+                  "id": "l4ANQ",
+                  "width": 8,
+                  "height": 8,
+                  "fill": "#C7DCE8",
+                  "cornerRadius": 999
                 }
               ]
             }
