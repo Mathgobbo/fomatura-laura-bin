@@ -6,7 +6,7 @@ const navigationItems = [
   { label: "Início", href: "/" },
   { label: "Conservação", href: "/unidades-de-conservacao" },
   // { label: "Fotos", href: "#" },
-  // { label: "Recados", href: "#" },
+  { label: "Recados", href: "/recados" },
 ];
 
 type HeaderProps = {

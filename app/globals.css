@@ -7,6 +7,17 @@
   --brand-secondary: #77a6c4;
   --brand-surface: #ffffff;
   --brand-ink: #434634;
+  --border: #d8e4ea;
+  --input: #c6d6de;
+  --ring: #286181;
+  --muted: #edf3f6;
+  --muted-foreground: #66737b;
+  --card: #ffffff;
+  --card-foreground: #434634;
+  --popover: #ffffff;
+  --popover-foreground: #434634;
+  --primary-foreground: #f8fbfd;
+  --secondary-foreground: #1f4f69;
 }
 
 @theme inline {
@@ -16,6 +27,17 @@
   --color-secondary: var(--brand-secondary);
   --color-surface: var(--brand-surface);
   --color-ink: var(--brand-ink);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary-foreground: var(--secondary-foreground);
   --font-sans: var(--font-geist-sans);
   --font-serif: var(--font-newsreader);
   --font-mono: var(--font-ibm-plex-mono);
@@ -54,10 +76,6 @@ body {
   .font-heading {
     font-family: var(--font-newsreader), Georgia, serif;
   }
-}
-
-button {
-  font: inherit;
 }
 
 ::selection {
