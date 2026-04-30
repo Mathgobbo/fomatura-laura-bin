@@ -1,14 +1,18 @@
 import {
   addDoc,
   collection,
+  doc,
   getDocs,
   orderBy,
   query,
   serverTimestamp,
   Timestamp,
+  updateDoc,
 } from "firebase/firestore";
+import { getDownloadURL, ref, uploadBytes } from "firebase/storage";
 
-import { db } from "@/lib/firebase";
+import { compressImageFile } from "@/lib/compress-image";
+import { db, storage } from "@/lib/firebase";
 
 export type NoteTone = "sand" | "linen" | "stone" | "mist";
 
@@ -21,13 +25,15 @@ export type RecadoVisualMetadata = {
 export type CreateRecadoInput = {
   author: string;
   message: string;
-  attachmentName?: string;
+  file?: File;
 };
 
 export type RecadoRecord = {
   author: string;
   message: string;
   attachmentName?: string;
+  attachmentPath?: string;
+  attachmentUrl?: string;
   createdAt?: Timestamp | null;
   tone?: NoteTone;
   rotation?: string;
@@ -39,6 +45,8 @@ export type RecadoViewModel = {
   author: string;
   message: string;
   attachmentName?: string;
+  attachmentPath?: string;
+  attachmentUrl?: string;
   createdAt: string;
   tone: NoteTone;
   rotation: string;
@@ -81,7 +89,9 @@ function mapRecordToViewModel(
     id,
     author: record.author,
     message: record.message,
-    attachmentName: record.attachmentName,
+    attachmentName: record.attachmentName ?? undefined,
+    attachmentPath: record.attachmentPath ?? undefined,
+    attachmentUrl: record.attachmentUrl ?? undefined,
     createdAt: normalizeCreatedAt(record.createdAt),
     tone: record.tone ?? fallback.tone,
     rotation: record.rotation ?? fallback.rotation,
@@ -108,13 +118,32 @@ export async function createRecado(
 ) {
   const visualMetadata = getFallbackVisualMetadata(indexHint);
 
-  await addDoc(collection(db, RECADOS_COLLECTION), {
+  const docRef = await addDoc(collection(db, RECADOS_COLLECTION), {
     author: input.author,
     message: input.message,
-    attachmentName: input.attachmentName ?? null,
     createdAt: serverTimestamp(),
     tone: visualMetadata.tone,
     rotation: visualMetadata.rotation,
     accentOffset: visualMetadata.accentOffset,
+    attachmentName: null,
+    attachmentPath: null,
+    attachmentUrl: null,
+  });
+
+  if (!input.file) {
+    return;
+  }
+
+  const attachmentPath = `recados/${docRef.id}/file`;
+  const attachmentRef = ref(storage, attachmentPath);
+  const compressedFile = await compressImageFile(input.file);
+
+  await uploadBytes(attachmentRef, compressedFile);
+  const attachmentUrl = await getDownloadURL(attachmentRef);
+
+  await updateDoc(doc(db, RECADOS_COLLECTION, docRef.id), {
+    attachmentName: input.file.name,
+    attachmentPath,
+    attachmentUrl,
   });
 }

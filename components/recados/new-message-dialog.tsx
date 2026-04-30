@@ -1,6 +1,7 @@
 "use client";
 
 import * as React from "react";
+import Image from "next/image";
 import { Paperclip, Plus, Upload } from "lucide-react";
 import { mutate } from "swr";
 
@@ -23,6 +24,7 @@ export type NewMessageValues = {
   author: string;
   message: string;
   attachmentName?: string;
+  file?: File;
 };
 
 const initialDraft: NewMessageValues = {
@@ -40,6 +42,7 @@ export function NewMessageDialog({ noteCount }: NewMessageDialogProps) {
   const [draft, setDraft] = React.useState<NewMessageValues>(initialDraft);
   const [isSubmitting, setIsSubmitting] = React.useState(false);
   const [submitError, setSubmitError] = React.useState<string | null>(null);
+  const [previewUrl, setPreviewUrl] = React.useState<string | null>(null);
 
   const hasRequiredFields =
     draft.author.trim().length > 0 && draft.message.trim().length > 0;
@@ -52,9 +55,24 @@ export function NewMessageDialog({ noteCount }: NewMessageDialogProps) {
   }
 
   function handleFileChange(event: React.ChangeEvent<HTMLInputElement>) {
-    const fileName = event.target.files?.[0]?.name ?? "";
-    updateDraft("attachmentName", fileName);
+    const file = event.target.files?.[0];
+    updateDraft("file", file);
+    updateDraft("attachmentName", file?.name ?? "");
   }
+
+  React.useEffect(() => {
+    if (!draft.file) {
+      setPreviewUrl(null);
+      return;
+    }
+
+    const objectUrl = URL.createObjectURL(draft.file);
+    setPreviewUrl(objectUrl);
+
+    return () => {
+      URL.revokeObjectURL(objectUrl);
+    };
+  }, [draft.file]);
 
   async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -69,7 +87,7 @@ export function NewMessageDialog({ noteCount }: NewMessageDialogProps) {
         {
           author: draft.author.trim(),
           message: draft.message.trim(),
-          attachmentName: draft.attachmentName?.trim() || undefined,
+          file: draft.file,
         },
         noteCount,
       );
@@ -149,16 +167,31 @@ export function NewMessageDialog({ noteCount }: NewMessageDialogProps) {
               </Label>
               <label
                 htmlFor="attachment"
-                className="flex cursor-pointer flex-col items-center justify-center gap-2 rounded-[22px] border-2 border-dashed border-[#bfd0d8] bg-[#f5faf8] px-5 py-8 text-center transition-colors hover:border-primary/45 hover:bg-[#f2f8f5]"
+                className="flex cursor-pointer flex-col items-center justify-center gap-3 rounded-[22px] border-2 border-dashed border-[#bfd0d8] bg-[#f5faf8] px-5 py-8 text-center transition-colors hover:border-primary/45 hover:bg-[#f2f8f5]"
               >
-                <span className="flex size-12 items-center justify-center rounded-full bg-white/90 text-primary shadow-sm">
-                  <Upload className="size-5" />
-                </span>
+                {previewUrl ? (
+                  <div className="relative w-full max-w-sm overflow-hidden rounded-2xl border border-white/80 bg-white shadow-sm">
+                    <Image
+                      src={previewUrl}
+                      alt={draft.attachmentName || "Preview da foto selecionada"}
+                      width={720}
+                      height={540}
+                      unoptimized
+                      className="h-48 w-full object-cover"
+                    />
+                  </div>
+                ) : (
+                  <span className="flex size-12 items-center justify-center rounded-full bg-white/90 text-primary shadow-sm">
+                    <Upload className="size-5" />
+                  </span>
+                )}
                 <span className="text-sm font-semibold text-primary">
-                  Adicionar foto
+                  {previewUrl ? "Trocar foto" : "Adicionar foto"}
                 </span>
                 <span className="max-w-xs text-sm leading-6 text-foreground/60">
-                  Arraste uma imagem aqui ou clique para selecionar.
+                  {previewUrl
+                    ? "Clique para selecionar outra imagem."
+                    : "Arraste uma imagem aqui ou clique para selecionar."}
                 </span>
                 {draft.attachmentName ? (
                   <span className="inline-flex items-center gap-2 rounded-full bg-white px-3 py-1 text-xs font-medium text-foreground/75 shadow-sm">

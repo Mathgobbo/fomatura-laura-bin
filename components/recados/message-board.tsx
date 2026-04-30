@@ -1,6 +1,7 @@
 "use client";
 
 import { Paperclip } from "lucide-react";
+import Image from "next/image";
 import useSWR from "swr";
 
 import { NewMessageDialog } from "@/components/recados/new-message-dialog";
@@ -106,6 +107,21 @@ export function MessageBoard() {
                     )}
                   />
                   <div className="flex h-full flex-col justify-between gap-6">
+                    {note.attachmentUrl ? (
+                      <div className="relative overflow-hidden rounded-2xl border border-black/8 bg-white/50">
+                        <Image
+                          src={note.attachmentUrl}
+                          alt={
+                            note.attachmentName ||
+                            `Foto enviada por ${note.author}`
+                          }
+                          width={720}
+                          height={540}
+                          className="h-48 w-full object-cover"
+                        />
+                      </div>
+                    ) : null}
+
                     <p className="font-serif text-[1.55rem] leading-[1.18] text-ink">
                       {note.message}
                     </p>
@@ -115,12 +131,6 @@ export function MessageBoard() {
                         <span className="truncate">{note.author}</span>
                         <span>{formatDateLabel(note.createdAt)}</span>
                       </div>
-                      {note.attachmentName ? (
-                        <p className="inline-flex items-center gap-2 text-xs text-foreground/60">
-                          <Paperclip className="size-3.5" />
-                          {note.attachmentName}
-                        </p>
-                      ) : null}
                     </div>
                   </div>
                 </article>
